@@ -1,0 +1,1058 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "07c66b26-1510-4846-a8f3-3fc10a1bf007")
+	(paper "User" 1000 1150)
+	(lib_symbols)
+	(sheet
+		(at 232.41 127)
+		(size 110.49 168.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5e58ff5e-f39b-427f-bf27-79de1bad55ad")
+		(property "Sheetname" "LED_Matrix"
+			(at 232.41 126.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LED_Matrix.kicad_sch"
+			(at 232.41 296.4946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ANALOG_A0" input
+			(at 232.41 132.08 180)
+			(uuid "28e97c9d-f42a-4020-bad1-7ebd94c48302")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A1" input
+			(at 232.41 134.62 180)
+			(uuid "c783ce17-195b-4214-a6a3-507bec564e2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A2" input
+			(at 232.41 137.16 180)
+			(uuid "79f9cf87-671d-48af-80ff-d0cd4590c5e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A3" input
+			(at 232.41 139.7 180)
+			(uuid "ade9c164-e56b-48eb-9d20-b7ddfef89d84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A4" input
+			(at 232.41 142.24 180)
+			(uuid "4efdffd4-7877-49b2-933e-20586e3325ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A5" input
+			(at 232.41 144.78 180)
+			(uuid "01885c70-7c22-46b9-8794-7a2e25bcba06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A6" input
+			(at 232.41 147.32 180)
+			(uuid "cf90217f-770a-41f4-b976-8cbf07d1c823")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A7" input
+			(at 232.41 149.86 180)
+			(uuid "592e8c9e-575d-4900-b8e4-41257aec6ef4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A8" input
+			(at 232.41 152.4 180)
+			(uuid "7a53efc0-8e9c-4ad5-ad04-ed30c863fb3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A9" input
+			(at 232.41 154.94 180)
+			(uuid "56346272-dfe8-409a-b479-7f427e03e1ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A10" input
+			(at 232.41 157.48 180)
+			(uuid "3b6c7b37-13bc-4150-974f-edb56a44f192")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A11" input
+			(at 232.41 160.02 180)
+			(uuid "11a0ab46-5680-4be6-bd18-fc77457ebdc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A12" input
+			(at 232.41 162.56 180)
+			(uuid "145b163c-a509-4266-bfb8-279f0dba2aa6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A13" input
+			(at 232.41 165.1 180)
+			(uuid "387c5da1-3f36-4961-88b9-8acfbb063691")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A14" input
+			(at 232.41 167.64 180)
+			(uuid "1234dd65-3fb0-4261-a225-7a2f43e0358f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A15" input
+			(at 232.41 170.18 180)
+			(uuid "c45635b3-7784-45c7-8bcb-f50751294a0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A16" input
+			(at 232.41 172.72 180)
+			(uuid "4c495b78-f16a-4ed6-aa22-e4ada6e1f2b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A17" input
+			(at 232.41 175.26 180)
+			(uuid "ed74d716-0cbe-423f-86b5-5fac1f91555d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A18" input
+			(at 232.41 177.8 180)
+			(uuid "91f38464-93f4-485b-950e-aecea416a291")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A19" input
+			(at 232.41 180.34 180)
+			(uuid "04fe992b-898a-45c4-9b35-d8e2c27d37ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A20" input
+			(at 232.41 182.88 180)
+			(uuid "beb82fca-3b7d-462c-be27-907f9acdf7af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A21" input
+			(at 232.41 185.42 180)
+			(uuid "eabdbe1b-58e0-4daf-97f6-3a0ad3c7c68b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A22" input
+			(at 232.41 187.96 180)
+			(uuid "ce8afa7c-20c7-40d2-88db-cc1b9e0da817")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A23" input
+			(at 232.41 190.5 180)
+			(uuid "d51c813e-1338-484c-b2d1-14b08234423c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A24" input
+			(at 232.41 193.04 180)
+			(uuid "df6323c8-1f39-442f-a17d-0e1ba9d0c8e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A25" input
+			(at 232.41 195.58 180)
+			(uuid "8ae0d5d1-9d4a-4640-99b1-7e23658e5672")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A26" input
+			(at 232.41 198.12 180)
+			(uuid "ad606d4f-63dd-4299-8d5f-2801192800f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A27" input
+			(at 232.41 200.66 180)
+			(uuid "cccc9d2a-fa84-4bc0-a170-b52fb1672297")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A28" input
+			(at 232.41 203.2 180)
+			(uuid "392eef43-cafd-49a4-bf2d-fab002870c5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A29" input
+			(at 232.41 205.74 180)
+			(uuid "f8901c8a-84f3-4e7e-aa1d-d254d3cf84ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A30" input
+			(at 232.41 208.28 180)
+			(uuid "82e5cfb2-1d44-4969-bc7c-24cc0708b82f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A31" input
+			(at 232.41 210.82 180)
+			(uuid "a5616590-387f-459f-a470-b93107e798f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A32" input
+			(at 232.41 213.36 180)
+			(uuid "8f396db8-56e1-41a6-8515-8d966e47885f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A33" input
+			(at 232.41 215.9 180)
+			(uuid "a92e0525-f90d-4099-97f0-f93da339bd48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A34" input
+			(at 232.41 218.44 180)
+			(uuid "8a529a9f-528b-420d-a774-d076bfa8070f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A35" input
+			(at 232.41 220.98 180)
+			(uuid "82222a9d-d432-4064-b522-0224db085056")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A36" input
+			(at 232.41 223.52 180)
+			(uuid "b0d8911f-5285-4f10-9ee9-8c0c5371bada")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A37" input
+			(at 232.41 226.06 180)
+			(uuid "5c696072-bc8a-4b04-82a3-54982ae60ca1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A38" input
+			(at 232.41 228.6 180)
+			(uuid "82f0ed45-5e5f-4b2a-8a5a-11f6da334304")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A39" input
+			(at 232.41 231.14 180)
+			(uuid "8a7e34b9-9537-4f50-96f2-987e596cf338")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A40" input
+			(at 232.41 233.68 180)
+			(uuid "f5614c7e-44b7-4285-bbef-09f709d6bfd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A41" input
+			(at 232.41 236.22 180)
+			(uuid "d48819fa-ce6e-4455-9521-e4bf24bbc38c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A42" input
+			(at 232.41 238.76 180)
+			(uuid "f1175bce-e70a-48dc-a424-5a535b343a4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A43" input
+			(at 232.41 241.3 180)
+			(uuid "3f121bb2-a207-42e3-9cdc-1e3cf17d34a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A44" input
+			(at 232.41 243.84 180)
+			(uuid "5111cbb9-92fb-4dd4-ac61-c04f12ed9397")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A45" input
+			(at 232.41 246.38 180)
+			(uuid "9376dec5-bb2a-4cfb-accf-68a5eed2e1ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A46" input
+			(at 232.41 248.92 180)
+			(uuid "26a313b0-cbc5-4148-83c8-fb3f636751ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A47" input
+			(at 232.41 251.46 180)
+			(uuid "2634fc08-4f64-4b53-a46b-98792998fb57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A048" input
+			(at 232.41 254 180)
+			(uuid "872cc6c0-e5ff-4ce3-a788-33411d0c9247")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A49" input
+			(at 232.41 256.54 180)
+			(uuid "ae4a93e8-8178-4590-bf1f-34b5dab2dde8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A50" input
+			(at 232.41 259.08 180)
+			(uuid "b930a141-4091-40dd-ab8b-9e62e73e436d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A51" input
+			(at 232.41 261.62 180)
+			(uuid "610ceb5c-fcbf-4e3e-8dec-be8cda0160a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A52" input
+			(at 232.41 264.16 180)
+			(uuid "892299e7-94fe-4524-bda1-803e939e689a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A53" input
+			(at 232.41 266.7 180)
+			(uuid "86d1072a-84d0-4ad0-838c-398a84a5bc44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A54" input
+			(at 232.41 269.24 180)
+			(uuid "f237bcc9-0c2b-443c-a2f5-ec660437610e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A55" input
+			(at 232.41 271.78 180)
+			(uuid "93db0923-f1f2-4b19-baa3-2ea86cef8f62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A56" input
+			(at 232.41 274.32 180)
+			(uuid "f5c1a441-9642-4a67-b468-78756ada65fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A57" input
+			(at 232.41 276.86 180)
+			(uuid "e40bece4-278f-4fbc-84bd-c99c076883a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A58" input
+			(at 232.41 279.4 180)
+			(uuid "efd38c47-efad-40ac-ba78-163ecaac5fb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A59" input
+			(at 232.41 281.94 180)
+			(uuid "71176f28-6109-43ca-88b1-39ec6ba0a814")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A60" input
+			(at 232.41 284.48 180)
+			(uuid "2619660b-3dae-4911-ba2c-670f9665ed71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A61" input
+			(at 232.41 287.02 180)
+			(uuid "2049721a-50d6-47fa-a1ab-4860406402d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A62" input
+			(at 232.41 289.56 180)
+			(uuid "d0860845-fb58-4dad-ad3e-3a5caff3dc85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_A63" input
+			(at 232.41 292.1 180)
+			(uuid "e93b807c-a401-4165-b452-2237a44c4d2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K0" output
+			(at 259.08 295.91 270)
+			(uuid "8b4e38fe-a0c0-447e-8552-a85c7b9f4e49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K1" output
+			(at 261.62 295.91 270)
+			(uuid "3c47d675-208e-4bd6-bbe2-eb31403c4bb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K2" output
+			(at 264.16 295.91 270)
+			(uuid "1fb03566-83d9-4e22-a9e2-3febafde7a62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K3" output
+			(at 266.7 295.91 270)
+			(uuid "521ff54e-2d55-4010-875e-efd9d698dff7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K4" output
+			(at 269.24 295.91 270)
+			(uuid "0b6ffe3a-ec14-4784-88ea-0307d18490f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K5" output
+			(at 271.78 295.91 270)
+			(uuid "8bcb60b7-75cc-4977-adfe-1ad9a469803f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K6" output
+			(at 274.32 295.91 270)
+			(uuid "ff40d3ed-ec09-486d-91d6-6e253bac7712")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K7" output
+			(at 276.86 295.91 270)
+			(uuid "02c78a14-12f3-47cb-82fb-0fda5dd5574b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K8" output
+			(at 279.4 295.91 270)
+			(uuid "c9fdd3d0-74c7-4923-ba59-026c25b603b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K9" output
+			(at 281.94 295.91 270)
+			(uuid "d251b1e0-43ef-4a53-a0ba-c845adca71f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K10" output
+			(at 284.48 295.91 270)
+			(uuid "218e1cc9-920b-4895-a6a9-1b64bd232766")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K11" output
+			(at 287.02 295.91 270)
+			(uuid "3da82a12-001b-4f11-ba6a-909050d824f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K12" output
+			(at 289.56 295.91 270)
+			(uuid "63b576bd-b313-4a25-a46a-87526c2e5c85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K13" output
+			(at 292.1 295.91 270)
+			(uuid "c70c6c53-7b3e-4422-a197-06303c0dba1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K14" output
+			(at 294.64 295.91 270)
+			(uuid "305acc7f-b50e-4184-9648-9715f0d324ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K15" output
+			(at 297.18 295.91 270)
+			(uuid "735ac49b-99fb-4275-9464-4b3ae14ee857")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K16" output
+			(at 299.72 295.91 270)
+			(uuid "0f895f22-8a5b-4f22-8724-2232b5ca1d14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K17" output
+			(at 302.26 295.91 270)
+			(uuid "466807a9-9c16-4b32-90d0-a8a502d2df49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K18" output
+			(at 304.8 295.91 270)
+			(uuid "eca81e64-b3c8-468e-b98a-59901d52cd66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K19" output
+			(at 307.34 295.91 270)
+			(uuid "81e1ae17-6739-4812-92ec-6ed6b4f37931")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K20" output
+			(at 309.88 295.91 270)
+			(uuid "d22ea1d7-07ec-4c30-b2b2-fdd26b470220")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K21" output
+			(at 312.42 295.91 270)
+			(uuid "44137bae-054c-4d52-ae54-ffa745a30f66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K22" output
+			(at 314.96 295.91 270)
+			(uuid "165ae59f-2c8b-4228-a123-ea8e4502c4e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K23" output
+			(at 317.5 295.91 270)
+			(uuid "5650f948-d3b9-4e5e-ad61-67fa473b595c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K24" output
+			(at 320.04 295.91 270)
+			(uuid "7f315df2-f9f7-4ed4-aad7-2405e30826d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K25" output
+			(at 322.58 295.91 270)
+			(uuid "92b12b4a-5617-4370-92c6-ddc0b9824b02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K26" output
+			(at 325.12 295.91 270)
+			(uuid "d9a987b5-ff0d-4774-a480-e1ab7fde079f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K27" output
+			(at 327.66 295.91 270)
+			(uuid "e896d2e9-a3de-4361-81ba-a148e08079e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K28" output
+			(at 330.2 295.91 270)
+			(uuid "6505d872-1252-4752-945a-dc8be24f75cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K29" output
+			(at 332.74 295.91 270)
+			(uuid "70b67dde-9a24-4ee7-a6e9-58e6d1220fb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K30" output
+			(at 335.28 295.91 270)
+			(uuid "917ef7c1-330f-49a8-8872-a872b0ee6ffe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG_K31" output
+			(at 337.82 295.91 270)
+			(uuid "ca8c62b3-c5a6-43f8-ae5f-dc2c9dd9fb56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "VDISP"
+				(path "/07c66b26-1510-4846-a8f3-3fc10a1bf007"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 232.41 302.26)
+		(size 110.49 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7dc06602-276f-44ea-8d1e-8bf5e22ab2a2")
+		(property "Sheetname" "LowSideDriver"
+			(at 232.41 301.5484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LowSideDriver.kicad_sch"
+			(at 232.41 320.6246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VDISP"
+				(path "/07c66b26-1510-4846-a8f3-3fc10a1bf007"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
